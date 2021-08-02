@@ -8,7 +8,7 @@ comment :
   
   
 ex)   
-#210802_김경일_revirewL 레이아웃 조정 외  
+#210802_김경일_reviewL 레이아웃 조정 외  
 commit date : 210802   
 writer : 김경일   
 branch : gyeong_temp   
